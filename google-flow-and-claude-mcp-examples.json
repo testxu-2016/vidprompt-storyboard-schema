@@ -1,0 +1,68 @@
+{
+  "schema": "vidprompt.storyboard.v1",
+  "repository": "https://github.com/testxu-2016/vidprompt-storyboard-schema",
+  "updated": "2026-12-15",
+  "live_workbenches": {
+    "main": "https://vidprompt.app/",
+    "google_flow_prompt_generator": "https://vidprompt.app/google-flow-prompt-generator",
+    "google_flow_video_to_prompt": "https://vidprompt.app/google-flow-video-to-prompt",
+    "google_flow_prompts": "https://vidprompt.app/google-flow-prompts",
+    "claude_video_prompt_generator": "https://vidprompt.app/claude-video-prompt-generator",
+    "json_prompt_generator": "https://vidprompt.app/json-prompt-generator"
+  },
+  "examples": [
+    {
+      "id": "google-flow-veo31-ingredients",
+      "target_model": "google-flow-veo-3.1",
+      "source_page": "https://vidprompt.app/google-flow-prompt-generator",
+      "aspect_ratio": "16:9",
+      "duration": "00:08",
+      "ingredients": ["@hero_woman", "@clear_umbrella"],
+      "guardrails": "continuous unbroken take, steady motion, no ad-libbing",
+      "shots": [
+        {
+          "shot_index": 1,
+          "timecode": "00:00-00:04",
+          "shot_type": "Medium close-up",
+          "camera_motion": "Slow push-in, eye-level 50mm look",
+          "lighting": "Pink and cyan neon storefront reflections on wet Tokyo asphalt",
+          "audio_cue": "Heavy rain pattering on clear umbrella, distant city hum, no background music"
+        },
+        {
+          "shot_index": 2,
+          "timecode": "00:04-00:08",
+          "shot_type": "Tight close-up",
+          "camera_motion": "Continue slow push-in",
+          "lighting": "Moody neon rim backlight highlighting falling water droplets",
+          "audio_cue": "Rhythmic raindrop impact on clear plastic canopy, no background music"
+        }
+      ]
+    },
+    {
+      "id": "claude-mcp-remotion-dispatch",
+      "target_model": "claude-mcp-video-pipeline",
+      "source_page": "https://vidprompt.app/claude-video-prompt-generator",
+      "compatible_generators": ["seedance-2.5", "veo-3.1", "kling-3.0", "runway-gen-4"],
+      "aspect_ratio": "16:9",
+      "duration": "00:06",
+      "shots": [
+        {
+          "shot_index": 1,
+          "timecode": "00:00-00:03",
+          "shot_type": "Macro commercial product insert",
+          "camera_motion": "Locked tripod with subtle micro push-in on 50mm macro",
+          "lighting": "Dark studio specular rim light accentuating amber glass bottle curves",
+          "audio_cue": "Soft water ripples, quiet studio room tone, no background music"
+        },
+        {
+          "shot_index": 2,
+          "timecode": "00:03-00:06",
+          "shot_type": "Dynamic slow-motion macro",
+          "camera_motion": "Continue subtle micro push-in",
+          "lighting": "Crisp bright rim highlights illuminating suspended water droplets",
+          "audio_cue": "Clean water splash impact and reverberating liquid droplets, no music"
+        }
+      ]
+    }
+  ]
+}
